@@ -1,0 +1,13 @@
+{
+ "_comment": "Phase 1 diagnostic: preprint seeds (W <= -1.96), bug-fixed SBC, corrupted fMRIs excluded. Relative paths are relative to this file.",
+ "clinical_list": "participants/clinical_seed_participants.txt",
+ "reference_list": "participants/reference_participants.txt",
+ "seed_dir": "/scratch/itellaetxe/a4learn_deviation_maps/data/atrophy_seeds",
+ "seed_template": "atrophy_seed_{bid}.nii.gz",
+ "fmri_dir": "/scratch/itellaetxe/a4learn_deviation_maps/data/fMRI/data2mm_w0",
+ "gm_mask": "/scratch/itellaetxe/a4learn_deviation_maps/data/fMRI/GM_mask_2mm.nii.gz",
+ "out_dir": "/scratch/itellaetxe/a4learn_deviation_maps/data/output_revision_1/atrophy_w196_bugfix",
+ "fd_threshold": 0.3,
+ "min_seed_voxels": 1,
+ "save_reference_stack": true
+}

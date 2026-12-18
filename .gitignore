@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+
+# A4/LEARN participant IDs: never commit them (data use agreement)
+revision/dipc/participants/
